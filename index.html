@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Impresionart ofrece bolsas de manta personalizadas mediante serigrafía.">
+
+    <title>Impresionart | Bolsas personalizadas</title>
+
+    <style>
+
+        /* CONFIGURACIÓN GENERAL */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #E8F6F2;
+            color: #333333;
+        }
+
+        /* ENCABEZADO */
+
+        header {
+            background: #7FCFC3;
+            color: #FFFFFF;
+            padding: 25px 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 35px;
+            letter-spacing: 3px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 25px;
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* SECCIONES */
+
+        section {
+            padding: 45px 8%;
+        }
+
+        h2 {
+            color: #397F73;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 27px;
+        }
+
+        /* PRESENTACIÓN */
+
+        .presentacion {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 35px;
+            flex-wrap: wrap;
+        }
+
+        .presentacion img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .presentacion p {
+            flex: 1;
+            min-width: 250px;
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        /* TABLA DE PRODUCTOS */
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #FFFFFF;
+        }
+
+        th, td {
+            border: 1px solid #D5E5E0;
+            padding: 14px;
+            text-align: center;
+        }
+
+        th {
+            background: #7FCFC3;
+            color: #FFFFFF;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #F1FAF7;
+        }
+
+        /* FORMULARIO */
+
+        form {
+            max-width: 600px;
+            margin: auto;
+            background: #FFFFFF;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #397F73;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #B9DCD3;
+            border-radius: 6px;
+            font: inherit;
+        }
+
+        input:focus, textarea:focus {
+            outline: 2px solid #7FCFC3;
+        }
+
+        /* BOTONES */
+
+        button, .boton-instagram {
+            display: inline-block;
+            background: #397F73;
+            color: #FFFFFF;
+            border: none;
+            padding: 13px 25px;
+            margin-top: 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        button:hover, .boton-instagram:hover {
+            background: #286358;
+        }
+
+        /* VIDEO */
+
+        .multimedia {
+            text-align: center;
+        }
+
+        .multimedia p {
+            margin-bottom: 20px;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 650px;
+            aspect-ratio: 16 / 9;
+            border: none;
+            border-radius: 12px;
+        }
+
+        /* INSTAGRAM */
+
+        .instagram {
+            text-align: center;
+            background: #F1FAF7;
+            border-radius: 12px;
+        }
+
+        .instagram p {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background: #7FCFC3;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+        }
+
+        footer a {
+            color: #FFFFFF;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* DISEÑO RESPONSIVO */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            section {
+                padding: 30px 5%;
+            }
+
+            .presentacion {
+                flex-direction: column;
+            }
+
+            .presentacion img {
+                max-width: 100%;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 8px 5px;
+            }
+
+            form {
+                padding: 18px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+
+    <header>
+
+        <h1>IMPRESIONART</h1>
+
+        <p>Bolsas personalizadas para expresar tu estilo</p>
+
+        <nav aria-label="Menú principal">
+
+            <ul>
+
+                <li><a href="#inicio">Inicio</a></li>
+
+                <li><a href="#productos">Productos</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+                <li><a href="#video">Galería</a></li>
+
+                <li><a href="#instagram">Instagram</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- SECCIÓN DE PRESENTACIÓN -->
+
+        <section id="inicio">
+
+            <h2>Bienvenidos a Impresionart</h2>
+
+            <div class="presentacion">
+
+                <img
+                    src="https://images.squarespace-cdn.com/content/v1/54b08893e4b0d12f245344f2/1688159617886-FDPH4GYKYS2JIDW2JBQK/TB006_Floral.jpg?format=1500w"
+                    alt="Bolsa de manta natural con diseño serigrafiado">
+
+                <p>
+
+                    En Impresionart ofrecemos bolsas de manta
+                    personalizadas que combinan creatividad,
+                    diseño y funcionalidad.
+
+                    Nuestro objetivo es ofrecer productos
+                    originales que permitan a cada cliente
+                    expresar su personalidad mediante diseños
+                    únicos.
+
+                    Utilizamos técnicas de personalización
+                    como la serigrafía para crear bolsas
+                    ideales para uso cotidiano, regalos,
+                    emprendimientos y eventos sociales.
+
+                    Cada producto representa una oportunidad
+                    para transformar una bolsa sencilla
+                    en un accesorio original y creativo.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- TABLA DE PRODUCTOS -->
+
+        <section id="productos">
+
+            <h2>Nuestros productos</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Producto</th>
+
+                        <th>Características</th>
+
+                        <th>Precio</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Bolsa de manta básica</td>
+
+                        <td>Bolsa de tela natural</td>
+
+                        <td>$120 MXN</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Bolsa personalizada</td>
+
+                        <td>Diseño exclusivo en serigrafía</td>
+
+                        <td>$180 MXN</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Bolsa premium</td>
+
+                        <td>Diseño y acabados especiales</td>
+
+                        <td>$250 MXN</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+
+        <section id="contacto">
+
+            <h2>Contáctanos</h2>
+
+            <form action="#" method="get">
+
+                <label for="nombre">
+                    Nombre completo:
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Escribe tu nombre"
+                    required
+                    minlength="3">
+
+                <label for="correo">
+                    Correo electrónico:
+                </label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    placeholder="ejemplo@correo.com"
+                    required>
+
+                <label for="mensaje">
+                    Mensaje:
+                </label>
+
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="5"
+                    placeholder="Cuéntanos qué producto buscas"
+                    required
+                    minlength="10"></textarea>
+
+                <button type="submit">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- VIDEO DE YOUTUBE -->
+
+        <section id="video" class="multimedia">
+
+            <h2>Conoce nuestro trabajo</h2>
+
+            <p>
+
+                Descubre el proceso creativo y las posibilidades
+                de personalización de nuestros productos.
+
+            </p>
+
+            <iframe
+
+                src="https://www.youtube.com/embed/sSUDkxxRA0Q"
+
+                title="Video de Impresionart en YouTube"
+
+                allow="accelerometer; autoplay; clipboard-write;
+                encrypted-media; gyroscope; picture-in-picture;
+                web-share"
+
+                referrerpolicy="strict-origin-when-cross-origin"
+
+                allowfullscreen>
+
+            </iframe>
+
+        </section>
+
+        <!-- INSTAGRAM DE IMPRESIONART -->
+
+        <section id="instagram" class="instagram">
+
+            <h2>Síguenos en Instagram</h2>
+
+            <p>
+
+                Conoce nuestros productos, diseños,
+                novedades y proyectos personalizados.
+
+                Visita nuestro perfil oficial y descubre
+                todo lo que podemos crear para ti.
+
+            </p>
+
+            <a
+
+                href="https://www.instagram.com/impresionesartcom/"
+
+                target="_blank"
+
+                rel="noopener noreferrer"
+
+                class="boton-instagram">
+
+                Visitar Instagram de Impresionart
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p>
+            © 2026 Impresionart.
+            Todos los derechos reservados.
+        </p>
+
+        <p>Síguenos en nuestras redes sociales:</p>
+
+        <a
+            href="https://www.instagram.com/impresionesartcom/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Instagram
+
+        </a>
+
+        <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            Facebook
+
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
